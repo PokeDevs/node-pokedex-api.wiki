@@ -22,7 +22,7 @@ Returns a Evolution Stone object containing the details about the evolution ston
 | --- | --- | --- | --- | --- |
 | slug | `String` | ❌ | *none* | The string used to identify this evolution stone |
 
-**Returns:** [Promise]<[Array]>
+**Returns:** [Promise]<[EvolutionStone]>
 
 **Example:**
 ```js
@@ -33,3 +33,4 @@ pokedex.getEvolutionStone('dusk')
 
 [Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 [Array]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array
+[EvolutionStone]: https://pokedevs.bastionbot.org/resources/evolution-stones/#evolution-stone-object
