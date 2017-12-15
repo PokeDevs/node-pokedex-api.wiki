@@ -1,6 +1,6 @@
-# Pokedex
 Welcome to the `node-pokedex-api` wiki! Getting started with this library is a piece of cake.
 
+# Pokedex
 ## Constructor
 ```js
 new Pokedex(options);
