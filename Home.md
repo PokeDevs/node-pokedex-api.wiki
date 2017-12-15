@@ -25,7 +25,7 @@ Click on the endpoint to see available methods and it's usage and examples.
 
 * [Categories](Categories)
 * [Egg Groups](Egg-Groups)
-* [Evolution Stone](Evolution-Stone)
-* League
+* [Evolution Stones](Evolution-Stones)
+* [Leagues](Leagues)
 * Pokémon
 * [Types](Types)
