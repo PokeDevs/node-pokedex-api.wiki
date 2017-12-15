@@ -1,6 +1,6 @@
 ### Available Methods
 * [getEvolutionStones](#getevolutionstones)
-* [getEvolutionStone](#getevolutionstone)
+* [getEvolutionStone](#getevolutionstoneslug)
 
 ## Methods
 ### `.getEvolutionStones()`
