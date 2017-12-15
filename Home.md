@@ -1,8 +1,17 @@
-Welcome to the node-pokedex-api wiki!
+# Pokedex
+Welcome to the `node-pokedex-api` wiki! Getting started with this library is a piece of cake.
 
-## Quick Start
-Getting started with this library is a piece of cake.
+## Constructor
+```js
+new Pokedex(options);
+```
+| Parameter | Type | Optional | Default | Description |
+| --- | --- | --- | --- | --- |
+| options | `Object` | ✔ | | The options for Pokedex API library |
+| options.userAgent | `String` | ✔ | *none* | The User-Agent header for the HTTP request |
+| options.version | `String` | ✔ | `'v1'` | The version of the Pokedex API |
 
+#### Example
 ```js
 const Pokedex = require('pokedex-api');
 const pokedex = new Pokedex({
