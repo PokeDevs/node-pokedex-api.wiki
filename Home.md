@@ -28,4 +28,4 @@ Click on the endpoint to see available methods and it's usage and examples.
 * Evolution Stone
 * League
 * Pokémon
-* Types
+* [Types](Types)
