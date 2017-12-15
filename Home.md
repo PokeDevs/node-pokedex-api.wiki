@@ -23,7 +23,7 @@ const pokedex = new Pokedex({
 ### Available Endpoints
 Click on the endpoint to see available methods and it's usage and examples.
 
-* Categories
+* [Categories](categories)
 * Egg Groups
 * Evolution Stone
 * League
