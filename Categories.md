@@ -1,5 +1,3 @@
-# Pokémon Categories
-
 ### Available Methods
 * [getCategories](#getcategories)
 
