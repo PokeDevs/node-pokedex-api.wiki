@@ -3,6 +3,26 @@
 * [getPokemonCounts](#getpokemoncounts)
 
 ## Methods
+### `.getPokemonByName(name)`
+Returns an array of Pokémon objects containing all the forms of the Pokémon specified the Pokédex number.
+
+| Parameter | Type | Optional | Default | Description |
+| --- | --- | --- | --- | --- |
+| name | `String` | ❌ | *none* | The name of the Pokémon |
+
+**Returns:** [Promise]<[Pokemon]>
+
+**Example:**
+```js
+/*
+ * It's best practice to use encodeURIComponent() to encode the name
+ * string so the API server doesn't respond with 404.
+ */
+pokedex.getPokemonByName(encodeURIComponent('Pikachu'))
+  .then(pokemon => console.log(pokemon))
+  .catch(console.error);
+```
+
 ### `.getPokemonByNumber(number)`
 Returns an array of Pokémon objects containing all the forms of the Pokémon specified the Pokédex number.
 
