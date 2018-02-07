@@ -1,4 +1,5 @@
 ### Available Methods
+* [getPokemonByName](#getpokemonbynamename)
 * [getPokemonByNumber](#getpokemonbynumbernumber)
 * [getPokemonCounts](#getpokemoncounts)
 
