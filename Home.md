@@ -1,31 +1,13 @@
-Welcome to the `node-pokedex-api` wiki! Getting started with this library is a piece of cake.
+## Table of contents
 
-# Pokedex
-## Constructor
-```js
-new Pokedex(options);
-```
-| Parameter | Type | Optional | Default | Description |
-| --- | --- | --- | --- | --- |
-| options | `Object` | ✔ | | The options for Pokedex API library |
-| options.userAgent | `String` | ✔ | *none* | The User-Agent header for the HTTP request |
-| options.version | `String` | ✔ | `'v1'` | The version of the Pokedex API |
+### Classes
 
-#### Example
-```js
-const Pokedex = require('pokedex-api');
-const pokedex = new Pokedex({
-  userAgent: 'ExampleApp (https://example.com, v2.0.1)',
-  version: 'v1'
-});
-```
+- [Pokedex](classes/Pokedex.md)
 
-### Available Endpoints
-Click on the endpoint to see available methods and it's usage and examples.
+### Interfaces
 
-* [Categories](Categories)
-* [Egg Groups](Egg-Groups)
-* [Evolution Stones](Evolution-Stones)
-* [Leagues](Leagues)
-* [Pokémon](Pok%C3%A9mon)
-* [Types](Types)
+- [EvolutionStone](interfaces/EvolutionStone.md)
+- [EvolutionStoneList](interfaces/EvolutionStoneList.md)
+- [PokedexOptions](interfaces/PokedexOptions.md)
+- [Pokemon](interfaces/Pokemon.md)
+- [PokemonList](interfaces/PokemonList.md)
