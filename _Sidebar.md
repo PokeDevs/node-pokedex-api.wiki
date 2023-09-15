@@ -1,5 +1,3 @@
-- [Home](../wiki/Home)
-
 ### Classes
 
 - [Pokedex](../wiki/Pokedex)
