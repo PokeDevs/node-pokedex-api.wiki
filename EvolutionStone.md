@@ -1,16 +1,14 @@
-[Home](../Home.md) / EvolutionStone
-
 # Interface: EvolutionStone
 
 ## Table of contents
 
 ### Properties
 
-- [aka](EvolutionStone.md#aka)
-- [effects](EvolutionStone.md#effects)
-- [name](EvolutionStone.md#name)
-- [slug](EvolutionStone.md#slug)
-- [sprite](EvolutionStone.md#sprite)
+- [aka](../wiki/EvolutionStone#aka)
+- [effects](../wiki/EvolutionStone#effects)
+- [name](../wiki/EvolutionStone#name)
+- [slug](../wiki/EvolutionStone#slug)
+- [sprite](../wiki/EvolutionStone#sprite)
 
 ## Properties
 

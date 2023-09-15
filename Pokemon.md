@@ -1,25 +1,23 @@
-[Home](../Home.md) / Pokemon
-
 # Interface: Pokemon
 
 ## Table of contents
 
 ### Properties
 
-- [abilities](Pokemon.md#abilities)
-- [baseStats](Pokemon.md#basestats)
-- [breeding](Pokemon.md#breeding)
-- [codename](Pokemon.md#codename)
-- [gen](Pokemon.md#gen)
-- [height](Pokemon.md#height)
-- [mega](Pokemon.md#mega)
-- [name](Pokemon.md#name)
-- [number](Pokemon.md#number)
-- [species](Pokemon.md#species)
-- [sprite](Pokemon.md#sprite)
-- [training](Pokemon.md#training)
-- [types](Pokemon.md#types)
-- [weight](Pokemon.md#weight)
+- [abilities](../wiki/Pokemon#abilities)
+- [baseStats](../wiki/Pokemon#basestats)
+- [breeding](../wiki/Pokemon#breeding)
+- [codename](../wiki/Pokemon#codename)
+- [gen](../wiki/Pokemon#gen)
+- [height](../wiki/Pokemon#height)
+- [mega](../wiki/Pokemon#mega)
+- [name](../wiki/Pokemon#name)
+- [number](../wiki/Pokemon#number)
+- [species](../wiki/Pokemon#species)
+- [sprite](../wiki/Pokemon#sprite)
+- [training](../wiki/Pokemon#training)
+- [types](../wiki/Pokemon#types)
+- [weight](../wiki/Pokemon#weight)
 
 ## Properties
 

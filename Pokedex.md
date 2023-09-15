@@ -1,26 +1,24 @@
-[Home](../Home.md) / Pokedex
-
 # Class: Pokedex
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](Pokedex.md#constructor)
+- [constructor](../wiki/Pokedex#constructor)
 
 ### Properties
 
-- [authorization](Pokedex.md#authorization)
-- [url](Pokedex.md#url)
-- [useragent](Pokedex.md#useragent)
+- [authorization](../wiki/Pokedex#authorization)
+- [url](../wiki/Pokedex#url)
+- [useragent](../wiki/Pokedex#useragent)
 
 ### Methods
 
-- [getEvolutionStone](Pokedex.md#getevolutionstone)
-- [getPokemon](Pokedex.md#getpokemon)
-- [listEvolutionStones](Pokedex.md#listevolutionstones)
-- [listPokemon](Pokedex.md#listpokemon)
-- [request](Pokedex.md#request)
+- [getEvolutionStone](../wiki/Pokedex#getevolutionstone)
+- [getPokemon](../wiki/Pokedex#getpokemon)
+- [listEvolutionStones](../wiki/Pokedex#listevolutionstones)
+- [listPokemon](../wiki/Pokedex#listpokemon)
+- [request](../wiki/Pokedex#request)
 
 ## Constructors
 
@@ -32,7 +30,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `options` | [`PokedexOptions`](../interfaces/PokedexOptions.md) |
+| `options` | [`PokedexOptions`](../wiki/PokedexOptions) |
 
 #### Defined in
 
@@ -72,7 +70,7 @@ ___
 
 ### getEvolutionStone
 
-▸ **getEvolutionStone**(`name`): `Promise`<[`EvolutionStone`](../interfaces/EvolutionStone.md)\>
+▸ **getEvolutionStone**(`name`): `Promise`<[`EvolutionStone`](../wiki/EvolutionStone)\>
 
 Get the details of the specified evolution stone.
 
@@ -84,7 +82,7 @@ Get the details of the specified evolution stone.
 
 #### Returns
 
-`Promise`<[`EvolutionStone`](../interfaces/EvolutionStone.md)\>
+`Promise`<[`EvolutionStone`](../wiki/EvolutionStone)\>
 
 #### Defined in
 
@@ -94,7 +92,7 @@ ___
 
 ### getPokemon
 
-▸ **getPokemon**(`slug`): `Promise`<[`Pokemon`](../interfaces/Pokemon.md)[]\>
+▸ **getPokemon**(`slug`): `Promise`<[`Pokemon`](../wiki/Pokemon)[]\>
 
 Get the details of the specified Pokémon and its forms.
 
@@ -106,7 +104,7 @@ Get the details of the specified Pokémon and its forms.
 
 #### Returns
 
-`Promise`<[`Pokemon`](../interfaces/Pokemon.md)[]\>
+`Promise`<[`Pokemon`](../wiki/Pokemon)[]\>
 
 #### Defined in
 
@@ -116,13 +114,13 @@ ___
 
 ### listEvolutionStones
 
-▸ **listEvolutionStones**(): `Promise`<[`EvolutionStoneList`](../interfaces/EvolutionStoneList.md)\>
+▸ **listEvolutionStones**(): `Promise`<[`EvolutionStoneList`](../wiki/EvolutionStoneList)\>
 
 Get a list of all the evolution stones.
 
 #### Returns
 
-`Promise`<[`EvolutionStoneList`](../interfaces/EvolutionStoneList.md)\>
+`Promise`<[`EvolutionStoneList`](../wiki/EvolutionStoneList)\>
 
 #### Defined in
 
@@ -132,13 +130,13 @@ ___
 
 ### listPokemon
 
-▸ **listPokemon**(): `Promise`<[`PokemonList`](../interfaces/PokemonList.md)\>
+▸ **listPokemon**(): `Promise`<[`PokemonList`](../wiki/PokemonList)\>
 
 Get a list of all the discovered Pokémon.
 
 #### Returns
 
-`Promise`<[`PokemonList`](../interfaces/PokemonList.md)\>
+`Promise`<[`PokemonList`](../wiki/PokemonList)\>
 
 #### Defined in
 

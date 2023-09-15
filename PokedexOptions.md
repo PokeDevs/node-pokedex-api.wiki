@@ -1,13 +1,11 @@
-[Home](../Home.md) / PokedexOptions
-
 # Interface: PokedexOptions
 
 ## Table of contents
 
 ### Properties
 
-- [authorization](PokedexOptions.md#authorization)
-- [useragent](PokedexOptions.md#useragent)
+- [authorization](../wiki/PokedexOptions#authorization)
+- [useragent](../wiki/PokedexOptions#useragent)
 
 ## Properties
 
